@@ -193,14 +193,12 @@
   "258": 1,
   "212": 1,
   "216": 1,
-  "193": 1
+  "193": 1,
+  "177": 1,
+  "156": 1,
+  "5114": 1
  },
  "historial": [
-  {
-   "dia": "2026-09-23",
-   "id": 5535,
-   "titulo": "Estafas por Internet y Fraude Bancario: Cómo recuperar tu dinero con abogados expertos en ciberdelincuencia (Guía Real 2026)"
-  },
   {
    "dia": "2026-09-23",
    "id": 5520,
@@ -1185,6 +1183,21 @@
    "dia": "2026-11-29",
    "id": 193,
    "titulo": "Obligaciones abogado ejerciente"
+  },
+  {
+   "dia": "2026-11-30",
+   "id": 177,
+   "titulo": "Alta abogado autónomo"
+  },
+  {
+   "dia": "2026-11-30",
+   "id": 156,
+   "titulo": "Suministros médicos"
+  },
+  {
+   "dia": "2026-11-30",
+   "id": 5114,
+   "titulo": "Formas de terminación de contrato y cobrar el paro"
   }
  ]
 }
