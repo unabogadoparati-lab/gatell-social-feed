@@ -9,7 +9,7 @@
   "31": 1,
   "29": 1,
   "5065": 1,
-  "5543": 1,
+  "5543": 2,
   "5044": 1,
   "4953": 1,
   "4877": 1,
@@ -197,26 +197,11 @@
   "177": 1,
   "156": 1,
   "5114": 1,
-  "5621": 1,
-  "5608": 1,
+  "5621": 2,
+  "5608": 2,
   "5113": 1
  },
  "historial": [
-  {
-   "dia": "2026-09-24",
-   "id": 37,
-   "titulo": "Gatell &#038; Asociados: 20 años de experiencia a tu servicio"
-  },
-  {
-   "dia": "2026-09-24",
-   "id": 35,
-   "titulo": "Características del sistema Jurídico Español"
-  },
-  {
-   "dia": "2026-09-25",
-   "id": 31,
-   "titulo": "Derecho civil: consejos prácticos para ciudadanos"
-  },
   {
    "dia": "2026-09-25",
    "id": 29,
@@ -1201,6 +1186,21 @@
    "dia": "2026-12-01",
    "id": 5113,
    "titulo": "Todo lo que Necesitas Saber sobre las Hipotecas: Guía Completa"
+  },
+  {
+   "dia": "2026-12-02",
+   "id": 5621,
+   "titulo": "Vicios Ocultos en la Compraventa de Vivienda: Plazos, Cómo Reclamar al Vendedor y Casos Reales en la Costa del Sol"
+  },
+  {
+   "dia": "2026-12-02",
+   "id": 5608,
+   "titulo": "Ley de Atención a la Clientela: La Guía Legal 2026 para Frenar los Abusos de Grandes Compañías (Luz, Teléfono, Banca y Aerolíneas)"
+  },
+  {
+   "dia": "2026-12-02",
+   "id": 5543,
+   "titulo": "Contrato de Arras, Abusos de la Inmobiliaria y Medidas Cautelarísimas: Cómo Salvamos 71.800 € antes de que Vendieran la Finca a Terceros (Caso Real)"
   }
  ]
 }
