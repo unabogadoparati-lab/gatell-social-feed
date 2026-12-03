@@ -1,8 +1,8 @@
 {
  "publicaciones": {
-  "5535": 1,
-  "5520": 1,
-  "5515": 1,
+  "5535": 2,
+  "5520": 2,
+  "5515": 2,
   "5432": 1,
   "37": 1,
   "35": 1,
@@ -202,21 +202,6 @@
   "5113": 1
  },
  "historial": [
-  {
-   "dia": "2026-09-25",
-   "id": 29,
-   "titulo": "Los beneficios de una asesoría jurídica personalizada"
-  },
-  {
-   "dia": "2026-09-25",
-   "id": 5065,
-   "titulo": "El Fin del Secreto Bancario: Cómo el acuerdo FATCA entre España y EE. UU. impacta en sus cuentas y depósitos"
-  },
-  {
-   "dia": "2026-09-28",
-   "id": 5543,
-   "titulo": "Contrato de Arras, Abusos de la Inmobiliaria y Medidas Cautelarísimas: Cómo Salvamos 71.800 € antes de que Vendieran la Finca a Terceros (Caso Real)"
-  },
   {
    "dia": "2026-09-28",
    "id": 5044,
@@ -1201,6 +1186,21 @@
    "dia": "2026-12-02",
    "id": 5543,
    "titulo": "Contrato de Arras, Abusos de la Inmobiliaria y Medidas Cautelarísimas: Cómo Salvamos 71.800 € antes de que Vendieran la Finca a Terceros (Caso Real)"
+  },
+  {
+   "dia": "2026-12-03",
+   "id": 5535,
+   "titulo": "Estafas por Internet y Fraude Bancario: Cómo recuperar tu dinero con abogados expertos en ciberdelincuencia (Guía Real 2026)"
+  },
+  {
+   "dia": "2026-12-03",
+   "id": 5520,
+   "titulo": "Reclamación de IBI Injusta por Afección Real: Caso Real de Defensa frente a la Voracidad Recaudatoria Municipal"
+  },
+  {
+   "dia": "2026-12-03",
+   "id": 5515,
+   "titulo": "Revisión de Medidas de Apoyo y Remoción del Curador: Caso Real de Recuperación de Autonomía bajo la Ley 8/2021"
   }
  ]
 }
