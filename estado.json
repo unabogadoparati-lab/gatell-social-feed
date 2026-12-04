@@ -3,9 +3,9 @@
   "5535": 2,
   "5520": 2,
   "5515": 2,
-  "5432": 1,
-  "37": 1,
-  "35": 1,
+  "5432": 2,
+  "37": 2,
+  "35": 2,
   "31": 1,
   "29": 1,
   "5065": 1,
@@ -202,21 +202,6 @@
   "5113": 1
  },
  "historial": [
-  {
-   "dia": "2026-09-28",
-   "id": 5044,
-   "titulo": "Guía Completa del Derecho de Desistimiento para Productos Físicos"
-  },
-  {
-   "dia": "2026-09-28",
-   "id": 4953,
-   "titulo": "Seguro de Orfandad: La Oportunidad Gratuita que Tu Empresa No Puede Ignorar"
-  },
-  {
-   "dia": "2026-09-29",
-   "id": 4877,
-   "titulo": "Gastos Extraordinarios en Derecho de Familia: ¿Es Necesario el Consentimiento de Ambos Padres?"
-  },
   {
    "dia": "2026-09-29",
    "id": 4771,
@@ -1201,6 +1186,21 @@
    "dia": "2026-12-03",
    "id": 5515,
    "titulo": "Revisión de Medidas de Apoyo y Remoción del Curador: Caso Real de Recuperación de Autonomía bajo la Ley 8/2021"
+  },
+  {
+   "dia": "2026-12-04",
+   "id": 5432,
+   "titulo": "Inteligencia Artificial para Abogados: ¿El Fin del Despacho Tradicional o la Herramienta Definitiva?"
+  },
+  {
+   "dia": "2026-12-04",
+   "id": 37,
+   "titulo": "Gatell &#038; Asociados: 20 años de experiencia a tu servicio"
+  },
+  {
+   "dia": "2026-12-04",
+   "id": 35,
+   "titulo": "Características del sistema Jurídico Español"
   }
  ]
 }
