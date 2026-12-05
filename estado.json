@@ -6,9 +6,9 @@
   "5432": 2,
   "37": 2,
   "35": 2,
-  "31": 1,
-  "29": 1,
-  "5065": 1,
+  "31": 2,
+  "29": 2,
+  "5065": 2,
   "5543": 2,
   "5044": 1,
   "4953": 1,
@@ -202,21 +202,6 @@
   "5113": 1
  },
  "historial": [
-  {
-   "dia": "2026-09-29",
-   "id": 4771,
-   "titulo": "Protección de Inversores No Expertos: Riesgos en Fondos de Inversión y Caso Unicaja Banco"
-  },
-  {
-   "dia": "2026-09-29",
-   "id": 4750,
-   "titulo": "Blanqueo de Capitales: Un Análisis Completo desde la Perspectiva Penal y Administrativa en España"
-  },
-  {
-   "dia": "2026-09-30",
-   "id": 4636,
-   "titulo": "Informe IRE &#8211; La Herramienta Definitiva para Transacciones Inmobiliarias Seguras en España"
-  },
   {
    "dia": "2026-09-30",
    "id": 3619,
@@ -1201,6 +1186,21 @@
    "dia": "2026-12-04",
    "id": 35,
    "titulo": "Características del sistema Jurídico Español"
+  },
+  {
+   "dia": "2026-12-05",
+   "id": 31,
+   "titulo": "Derecho civil: consejos prácticos para ciudadanos"
+  },
+  {
+   "dia": "2026-12-05",
+   "id": 29,
+   "titulo": "Los beneficios de una asesoría jurídica personalizada"
+  },
+  {
+   "dia": "2026-12-05",
+   "id": 5065,
+   "titulo": "El Fin del Secreto Bancario: Cómo el acuerdo FATCA entre España y EE. UU. impacta en sus cuentas y depósitos"
   }
  ]
 }
