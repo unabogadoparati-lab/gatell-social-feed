@@ -10,9 +10,9 @@
   "29": 2,
   "5065": 2,
   "5543": 2,
-  "5044": 1,
-  "4953": 1,
-  "4877": 1,
+  "5044": 2,
+  "4953": 2,
+  "4877": 2,
   "4771": 1,
   "4750": 1,
   "4636": 1,
@@ -202,21 +202,6 @@
   "5113": 1
  },
  "historial": [
-  {
-   "dia": "2026-09-30",
-   "id": 3619,
-   "titulo": "Cómo Calcular la Pensión Alimenticia en España: Guía Completa"
-  },
-  {
-   "dia": "2026-09-30",
-   "id": 4307,
-   "titulo": "El alquiler vacacional y su relación con las comunidades de propietarios: En busca de un equilibrio armonioso"
-  },
-  {
-   "dia": "2026-10-01",
-   "id": 4281,
-   "titulo": "Derechos del Consumidor en España: Cómo Reclamar en Caso de Productos Defectuosos o Servicios Insatisfactorios"
-  },
   {
    "dia": "2026-10-01",
    "id": 2224,
@@ -1201,6 +1186,21 @@
    "dia": "2026-12-05",
    "id": 5065,
    "titulo": "El Fin del Secreto Bancario: Cómo el acuerdo FATCA entre España y EE. UU. impacta en sus cuentas y depósitos"
+  },
+  {
+   "dia": "2026-12-06",
+   "id": 5044,
+   "titulo": "Guía Completa del Derecho de Desistimiento para Productos Físicos"
+  },
+  {
+   "dia": "2026-12-06",
+   "id": 4953,
+   "titulo": "Seguro de Orfandad: La Oportunidad Gratuita que Tu Empresa No Puede Ignorar"
+  },
+  {
+   "dia": "2026-12-06",
+   "id": 4877,
+   "titulo": "Gastos Extraordinarios en Derecho de Familia: ¿Es Necesario el Consentimiento de Ambos Padres?"
   }
  ]
 }
