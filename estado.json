@@ -13,9 +13,9 @@
   "5044": 2,
   "4953": 2,
   "4877": 2,
-  "4771": 1,
-  "4750": 1,
-  "4636": 1,
+  "4771": 2,
+  "4750": 2,
+  "4636": 2,
   "3619": 1,
   "4307": 1,
   "4281": 1,
@@ -202,21 +202,6 @@
   "5113": 1
  },
  "historial": [
-  {
-   "dia": "2026-10-01",
-   "id": 2224,
-   "titulo": "Abogados Herencias Malaga"
-  },
-  {
-   "dia": "2026-10-01",
-   "id": 1686,
-   "titulo": "Abogados en Málaga Divorcio"
-  },
-  {
-   "dia": "2026-10-02",
-   "id": 1310,
-   "titulo": "Proof of stake"
-  },
   {
    "dia": "2026-10-02",
    "id": 203,
@@ -1201,6 +1186,21 @@
    "dia": "2026-12-06",
    "id": 4877,
    "titulo": "Gastos Extraordinarios en Derecho de Familia: ¿Es Necesario el Consentimiento de Ambos Padres?"
+  },
+  {
+   "dia": "2026-12-07",
+   "id": 4771,
+   "titulo": "Protección de Inversores No Expertos: Riesgos en Fondos de Inversión y Caso Unicaja Banco"
+  },
+  {
+   "dia": "2026-12-07",
+   "id": 4750,
+   "titulo": "Blanqueo de Capitales: Un Análisis Completo desde la Perspectiva Penal y Administrativa en España"
+  },
+  {
+   "dia": "2026-12-07",
+   "id": 4636,
+   "titulo": "Informe IRE &#8211; La Herramienta Definitiva para Transacciones Inmobiliarias Seguras en España"
   }
  ]
 }
