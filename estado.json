@@ -18,7 +18,7 @@
   "4636": 2,
   "3619": 2,
   "4307": 2,
-  "4281": 1,
+  "4281": 2,
   "2224": 1,
   "1686": 1,
   "1310": 1,
@@ -40,7 +40,7 @@
   "4726": 1,
   "3506": 1,
   "4588": 1,
-  "4085": 1,
+  "4085": 2,
   "3318": 1,
   "3245": 1,
   "4557": 1,
@@ -200,24 +200,9 @@
   "5621": 2,
   "5608": 2,
   "5113": 1,
-  "5657": 1
+  "5657": 2
  },
  "historial": [
-  {
-   "dia": "2026-10-03",
-   "id": 5546,
-   "titulo": "Jugaste al Balonmano o Deporte Profesional en los 80 y 90: Cómo el Real Decreto 739/2026 te Reconoce Años Extra de Cotización para tu Jubilación (Guía Legal Real)"
-  },
-  {
-   "dia": "2026-10-03",
-   "id": 5375,
-   "titulo": "Abogado Extranjería: Regularización 2026 para Nómadas Digitales y Cripto"
-  },
-  {
-   "dia": "2026-10-04",
-   "id": 5560,
-   "titulo": "Contrato Verbal de Alquiler, Subida de Renta y Venta de la Vivienda: Cómo Blindamos a un Inquilino en la Costa del Sol hasta 2028 (y 2030) frente a un Desalojo Imprevisto (Caso Real)"
-  },
   {
    "dia": "2026-10-04",
    "id": 5546,
@@ -1202,6 +1187,21 @@
    "dia": "2026-12-08",
    "id": 4307,
    "titulo": "El alquiler vacacional y su relación con las comunidades de propietarios: En busca de un equilibrio armonioso"
+  },
+  {
+   "dia": "2026-12-09",
+   "id": 5657,
+   "titulo": "Devolución del IVA a Turistas y No Residentes (DIVA): Cuándo Te la Pueden Denegar y Cómo Reclamar Ante el TEAR"
+  },
+  {
+   "dia": "2026-12-09",
+   "id": 4281,
+   "titulo": "Derechos del Consumidor en España: Cómo Reclamar en Caso de Productos Defectuosos o Servicios Insatisfactorios"
+  },
+  {
+   "dia": "2026-12-09",
+   "id": 4085,
+   "titulo": "El Alquiler Legal de Habitaciones en España: Guía para Inquilinos y Propietarios"
   }
  ]
 }
