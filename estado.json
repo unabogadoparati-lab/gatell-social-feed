@@ -41,8 +41,8 @@
   "3506": 1,
   "4588": 1,
   "4085": 2,
-  "3318": 1,
-  "3245": 1,
+  "3318": 2,
+  "3245": 2,
   "4557": 1,
   "4529": 1,
   "4486": 1,
@@ -200,24 +200,10 @@
   "5621": 2,
   "5608": 2,
   "5113": 1,
-  "5657": 2
+  "5657": 2,
+  "5667": 1
  },
  "historial": [
-  {
-   "dia": "2026-10-04",
-   "id": 5546,
-   "titulo": "Jugaste al Balonmano o Deporte Profesional en los 80 y 90: Cómo el Real Decreto 739/2026 te Reconoce Años Extra de Cotización para tu Jubilación (Guía Legal Real)"
-  },
-  {
-   "dia": "2026-10-04",
-   "id": 5257,
-   "titulo": "Planificación Sucesoria con la Sustitución Fideicomisaria"
-  },
-  {
-   "dia": "2026-10-05",
-   "id": 5197,
-   "titulo": "Felicitaciones Año Nuevo 2026: Humor, Amor y Reflexión"
-  },
   {
    "dia": "2026-10-05",
    "id": 33,
@@ -1202,6 +1188,21 @@
    "dia": "2026-12-09",
    "id": 4085,
    "titulo": "El Alquiler Legal de Habitaciones en España: Guía para Inquilinos y Propietarios"
+  },
+  {
+   "dia": "2026-12-10",
+   "id": 5667,
+   "titulo": "Incendio por Lavadora Defectuosa: Caso Real Ganado a Balay (BSH) y Cómo Cambia la Ley en 2026"
+  },
+  {
+   "dia": "2026-12-10",
+   "id": 3318,
+   "titulo": "Okupas: guía legal 2026 para recuperar tu vivienda"
+  },
+  {
+   "dia": "2026-12-10",
+   "id": 3245,
+   "titulo": "Abogados Alquiler Málaga"
   }
  ]
 }
