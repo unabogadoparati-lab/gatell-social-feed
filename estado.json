@@ -20,8 +20,8 @@
   "4307": 2,
   "4281": 2,
   "2224": 2,
-  "1686": 1,
-  "1310": 1,
+  "1686": 2,
+  "1310": 2,
   "203": 1,
   "126": 1,
   "5560": 2,
@@ -202,24 +202,10 @@
   "5113": 1,
   "5657": 2,
   "5667": 2,
-  "5680": 2
+  "5680": 2,
+  "5684": 1
  },
  "historial": [
-  {
-   "dia": "2026-10-07",
-   "id": 4973,
-   "titulo": "The Vital Influence of Roman Law in Spanish Legal Practice: Enduring Principles for Modern Lawyers"
-  },
-  {
-   "dia": "2026-10-07",
-   "id": 4792,
-   "titulo": "¿Quién paga la reparación del aire acondicionado en un local comercial? Guía legal con jurisprudencia»"
-  },
-  {
-   "dia": "2026-10-08",
-   "id": 4726,
-   "titulo": "Impuesto de Sucesiones y Donaciones en Andalucía 2025: cómo ahorrar miles de euros con asesoramiento legal"
-  },
   {
    "dia": "2026-10-08",
    "id": 3506,
@@ -1204,6 +1190,21 @@
    "dia": "2026-12-12",
    "id": 2184,
    "titulo": "Comprar sobre plano"
+  },
+  {
+   "dia": "2026-12-13",
+   "id": 5684,
+   "titulo": "Conducir sin Puntos o sin Haber Recogido el Carné tras un Curso: ¿Es Delito del Artículo 384 CP o Sanción Administrativa?"
+  },
+  {
+   "dia": "2026-12-13",
+   "id": 1686,
+   "titulo": "Abogados en Málaga Divorcio"
+  },
+  {
+   "dia": "2026-12-13",
+   "id": 1310,
+   "titulo": "Proof of stake"
   }
  ]
 }
