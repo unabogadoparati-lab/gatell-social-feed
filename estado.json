@@ -28,9 +28,9 @@
   "5546": 2,
   "5375": 2,
   "5257": 2,
-  "5197": 1,
-  "33": 1,
-  "27": 1,
+  "5197": 2,
+  "33": 2,
+  "27": 2,
   "23": 1,
   "5117": 1,
   "4985": 1,
@@ -206,21 +206,6 @@
   "5684": 2
  },
  "historial": [
-  {
-   "dia": "2026-10-10",
-   "id": 4529,
-   "titulo": "¿Por Qué los Jóvenes No Pueden Conseguir una Hipoteca? Desafíos y Soluciones en 2025"
-  },
-  {
-   "dia": "2026-10-10",
-   "id": 4486,
-   "titulo": "La Importancia de una Planificación Financiera: Garantizando un Futuro Seguro"
-  },
-  {
-   "dia": "2026-10-11",
-   "id": 5579,
-   "titulo": "Antenas de Telefonía en Comunidades de Propietarios: Quórum Legal, Pérdida de Valor del Ático y Jurisprudencia (Caso Real)"
-  },
   {
    "dia": "2026-10-11",
    "id": 4441,
@@ -1205,6 +1190,21 @@
    "dia": "2026-12-15",
    "id": 5257,
    "titulo": "Planificación Sucesoria con la Sustitución Fideicomisaria"
+  },
+  {
+   "dia": "2026-12-16",
+   "id": 5197,
+   "titulo": "Felicitaciones Año Nuevo 2026: Humor, Amor y Reflexión"
+  },
+  {
+   "dia": "2026-12-16",
+   "id": 33,
+   "titulo": "Todo lo que debes saber sobre la representación legal"
+  },
+  {
+   "dia": "2026-12-16",
+   "id": 27,
+   "titulo": "Casos de éxito de Gatell &#038; Asociados"
   }
  ]
 }
